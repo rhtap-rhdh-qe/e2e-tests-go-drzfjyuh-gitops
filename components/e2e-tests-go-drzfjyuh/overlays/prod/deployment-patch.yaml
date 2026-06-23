@@ -12,5 +12,5 @@ spec:
   template: 
     spec:
       containers:
-      - image: quay.io/redhat-appstudio/rhtap-task-runner:latest
+      - image: quay.io/rhtap_qe/e2e-tests-go-drzfjyuh:5cf3dcd23df41ce28f86412285dce6433d332881
         name: container-image  
